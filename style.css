@@ -1,0 +1,203 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;    
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    text-align: center;
+
+}
+#abdul{
+    height: 200px;
+    width: 100%;
+    background-color:rgba(0, 0, 0, 0.825);
+    color: white;
+    text-transform: capitalize;
+    font-size: 25px;
+    font-weight: 500;
+    padding: 50px;
+}
+#about{
+    height: 200px;
+    width: 90%;
+    background-color: whitesmoke;
+    color: black;
+    padding: 50px;
+    margin-left: 70px;
+    margin-top: 20px;
+    font-size: 25px;
+    font-weight: 500;
+}
+#about p{ 
+font-size: 23px;
+font-weight: 400;
+}
+#education {
+    height: 300px;
+    width: 90%;
+    background-color: lightblue;
+    color: black;
+    padding: 50px;
+    margin-left: 70px;
+    margin-top: 20px;
+    font-size: 25px;
+    font-weight: 500;
+}
+#bca {
+    height: 10px;
+    width: 90%;
+    background-color: white;
+    padding: 30px;
+    color: black;
+    margin-left: 70px;
+    margin-top: 20px;
+
+}
+#remuna {
+    height: 10px;
+    width: 90%;
+    background-color: white;
+    padding: 30px;
+    color: black;
+    margin-left: 70px;
+    margin-top: 20px; 
+}
+#skills {
+    height: 600x;
+    width: 90%;
+    background-color: rgba(244, 244, 7, 0.873);
+    color: black;
+    padding: 50px;
+    margin-left: 70px;
+    margin-top: 20px;
+    font-size: 25px;
+    font-weight: 500;
+        text-transform: uppercase;
+}
+
+#frontend {
+    height: 10px;
+    width: 90%;
+    background-color: white;
+    padding: 30px;
+    color: black;
+    margin-left: 70px;
+    margin-top: 20px; 
+}
+
+#java {
+    height: 10px;
+    width: 90%;
+    background-color: white;
+    padding: 30px;
+    color: black;
+    margin-left: 70px;
+    margin-top: 20px; 
+}
+
+#nextjs {
+    height: 10px;
+    width: 90%;
+    background-color: white;
+    padding: 30px;
+    color: black;
+    margin-left: 70px;
+    margin-top: 20px; 
+}
+
+#uiux {
+    height: 10px;
+    width: 90%;
+    background-color: white;
+    padding: 30px;
+    color: black;
+    margin-left: 70px;
+    margin-top: 20px; 
+}
+#project {
+    height: 600x;
+    width: 90%;
+    background-color: rgba(197, 68, 197, 0.856);
+    color: black;
+    padding: 50px;
+    margin-left: 70px;
+    margin-top: 20px;
+    font-size: 25px;
+    font-weight: 500;
+    font-style: italic;
+}
+#port {
+    height: 10px;
+    width: 90%;
+    background-color: white;
+    padding: 30px;
+    color: black;
+    margin-left: 70px;
+    margin-top: 20px; 
+}
+#landing {
+    height: 10px;
+    width: 90%;
+    background-color: white;
+    padding: 30px;
+    color: black;
+    margin-left: 70px;
+    margin-top: 20px; 
+}
+#blog {
+    height: 10px;
+    width: 90%;
+    background-color: white;
+    padding: 30px;
+    color: black;
+    margin-left: 70px;
+    margin-top: 20px; 
+}
+
+#contact {
+    height: 600x;
+    width: 90%;
+    background-color: rgba(144, 238, 144, 0.864);
+    color: black;
+    padding: 50px;
+    margin-left: 70px;
+    margin-top: 20px;
+    font-size: 25px;
+    font-weight: 500;
+}
+#phone {
+    height: 10px;
+    width: 90%;
+    background-color: white;
+    padding: 30px;
+    color: black;
+    margin-left: 70px;
+    margin-top: 20px; 
+}
+#email {
+    height: 10px;
+    width: 90%;
+    background-color: white;
+    padding: 30px;
+    color: black;
+    margin-left: 70px;
+    margin-top: 20px; 
+}
+#instaa{
+    height: 10px;
+    width: 90%;
+    background-color: white;
+    padding: 30px;
+    color: black;
+    margin-left: 70px;
+    margin-top: 20px; 
+
+}
